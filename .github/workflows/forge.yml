@@ -8,8 +8,12 @@ on:
         default: "0"
         required: true
       jobs:
-        description: "Nombre de jobs parallèles (1 compte + 5 assets chacun)"
+        description: "Nombre de jobs parallèles"
         default: "14"
+        required: true
+      per_job:
+        description: "Assets par job (multi-comptes + soumission concurrente)"
+        default: "5"
         required: true
       mode:
         description: "gen | rigtest"
@@ -51,30 +55,41 @@ jobs:
           python3 - <<'EOF'
           import json
           d = json.load(open("prompts.json"))["assets"]
-          off = int("${{ github.event.inputs.offset }}") + int("${{ matrix.job }}") * 5
-          sl = d[off:off+5]
+          per = int("${{ github.event.inputs.per_job }}")
+          off = int("${{ github.event.inputs.offset }}") + int("${{ matrix.job }}") * per
+          sl = d[off:off+per]
           json.dump(sl, open("slice.json", "w"))
-          print("SLICE", off, [s[0] for s in sl])
+          print("SLICE", off, len(sl), [s[0] for s in sl])
           EOF
-      - name: Register Tripo account
+      - name: Register Tripo accounts (autant que nécessaire)
         run: |
-          for i in 1 2 3; do
-            python3 register_account.py state.json && break
-            echo "retry inscription $i"; sleep 10
-          done
-          test -f state.json
-      - name: Generate assets
+          python3 - <<'EOF'
+          import json, math, subprocess, sys
+          n = len(json.load(open("slice.json")))
+          A = max(1, math.ceil(n / 5))
+          ok = 0
+          for i in range(A):
+              for attempt in range(3):
+                  r = subprocess.run(["python3", "register_account.py", f"state{i}.json"])
+                  if r.returncode == 0:
+                      ok += 1
+                      break
+                  print(f"retry inscription {i}/{attempt}")
+          print(f"COMPTES OK: {ok}/{A} pour {n} prompts")
+          sys.exit(0 if ok else 1)
+          EOF
+      - name: Generate assets (CONCURRENT)
         if: github.event.inputs.mode == 'gen'
         run: |
-          python3 gen_assets.py state.json slice.json out || true
+          python3 gen_assets.py slice.json out state*.json || true
           ls -la out || true
       - name: Rig test
         if: github.event.inputs.mode == 'rigtest'
         run: |
-          python3 gen_assets.py state.json slice.json out || true
+          python3 gen_assets.py slice.json out state*.json || true
           for f in out/*.pid; do
             NOM=$(basename "$f" .pid); PID=$(cat "$f")
-            python3 rig_character.py state.json "$PID" "$NOM" out || true
+            python3 rig_character.py state0.json "$PID" "$NOM" out || true
           done
           ls -la out || true
       - name: Upload artifacts
@@ -83,6 +98,5 @@ jobs:
           name: forge-job-${{ github.event.inputs.offset }}-${{ matrix.job }}
           path: |
             out/
-            state.json
           retention-days: 3
           if-no-files-found: warn
