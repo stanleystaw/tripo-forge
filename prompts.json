@@ -1,71 +1,972 @@
 {
-  "assets": [
-    ["perso_21_femme_tactique", "full body female game character wearing black tactical military outfit with vest and cargo pants, red hair ponytail, standing in A-pose arms apart, battle royale mobile game style like Free Fire, detailed textured, isolated on plain background"],
-    ["perso_22_femme_sniper", "full body female sniper game character wearing ghillie hood and green sniper suit, holding sniper rifle, standing in A-pose, battle royale mobile game style, detailed textured, isolated on plain background"],
-    ["perso_23_femme_ruelle", "full body young woman game character wearing urban streetwear jacket and jeans, sneakers, cap, standing in A-pose, battle royale mobile game style like Free Fire, detailed textured, isolated on plain background"],
-    ["perso_24_soldat_desert", "full body male soldier game character wearing desert camouflage uniform and tactical helmet, standing in A-pose arms apart, battle royale mobile game style, detailed textured, isolated on plain background"],
-    ["perso_25_soldat_neige", "full body male soldier game character wearing white snow camouflage armor and hood, standing in A-pose arms apart, battle royale mobile game style, detailed textured, isolated on plain background"],
-    ["perso_26_femme_cyber_blonde", "full body female cyberpunk game character with blonde hair, neon blue glowing jacket and futuristic pants, standing in A-pose, battle royale mobile game style, detailed textured, isolated on plain background"],
-    ["perso_27_homme_gaz", "full body male soldier game character wearing dark hazmat suit with gas mask and green glowing visor, standing in A-pose arms apart, battle royale mobile game style, detailed textured, isolated on plain background"],
-    ["perso_28_femme_medecin", "full body female combat medic game character wearing white and red tactical medic uniform with cross armband, standing in A-pose, battle royale mobile game style, detailed textured, isolated on plain background"],
-    ["perso_29_homme_motard", "full body male biker game character wearing black leather jacket with patches and sunglasses, jeans boots, standing in A-pose, battle royale mobile game style, detailed textured, isolated on plain background"],
-    ["perso_30_femme_kimono", "full body female game character wearing modern red and black kimono outfit with obi sash, japanese style, standing in A-pose, battle royale mobile game style, detailed textured, isolated on plain background"],
-    ["perso_31_soldat_lourd", "full body heavy armored male soldier game character wearing bulky dark green tactical armor with shoulder pads and helmet visor, standing in A-pose arms apart, battle royale mobile game style, detailed textured, isolated on plain background"],
-    ["perso_32_femme_punk", "full body female punk game character with pink mohawk hair, studded black leather vest and plaid pants, standing in A-pose, battle royale mobile game style, detailed textured, isolated on plain background"],
-    ["perso_33_veteran", "full body veteran male soldier game character with grey beard, battle scar face, worn military jacket and dog tags, standing in A-pose, battle royale mobile game style, detailed textured, isolated on plain background"],
-    ["perso_34_femme_sport", "full body female athlete game character wearing sporty tank top and leggings with ponytail headband, standing in A-pose, battle royale mobile game style, detailed textured, isolated on plain background"],
-    ["perso_35_homme_agent", "full body male secret agent game character wearing black suit with tie and earpiece, dark sunglasses, standing in A-pose, battle royale mobile game style, detailed textured, isolated on plain background"],
-    ["perso_36_femme_pilote", "full body female pilot game character wearing brown leather aviator jacket with goggles on head and white scarf, standing in A-pose, battle royale mobile game style, detailed textured, isolated on plain background"],
-    ["perso_37_homme_civil", "full body young male civilian game character wearing casual hoodie and cargo shorts with sneakers, standing in A-pose, battle royale mobile game style, detailed textured, isolated on plain background"],
-    ["perso_38_femme_louve", "full body female game character wearing grey wolf fur hood coat and tribal gear, standing in A-pose, battle royale mobile game style, detailed textured, isolated on plain background"],
-    ["perso_39_soldat_nuit", "full body male special forces soldier game character wearing all black night ops tactical suit with night vision goggles, standing in A-pose arms apart, battle royale mobile game style, detailed textured, isolated on plain background"],
-    ["perso_40_femme_ange", "full body female game character wearing elegant white and gold angel outfit with feathered wings accessory, standing in A-pose, battle royale mobile game style, detailed textured, isolated on plain background"],
-    ["batiment_hopital", "a modern hospital building white with red cross sign and emergency entrance, realistic video game asset, GTA style, isolated on plain background"],
-    ["batiment_ecole", "a school building with playground fence, two stories brick, realistic video game asset, GTA style, isolated on plain background"],
-    ["batiment_gratte_ciel", "a tall glass skyscraper office tower modern, realistic video game asset, GTA style, isolated on plain background"],
-    ["batiment_villa", "a luxury modern villa with swimming pool and palm trees, realistic video game asset, GTA style, isolated on plain background"],
-    ["batiment_usine", "an industrial factory building with chimneys and metal roof, realistic video game asset, GTA style, isolated on plain background"],
-    ["batiment_mairie", "a city hall building classical architecture with columns and flag, realistic video game asset, GTA style, isolated on plain background"],
-    ["batiment_banque", "a bank building with stone columns and ATM entrance, realistic video game asset, GTA style, isolated on plain background"],
-    ["batiment_motel", "a roadside motel building with neon sign and doors row, realistic video game asset, GTA style, isolated on plain background"],
-    ["vehicule_pompier", "a red fire truck ladder truck with equipment, realistic video game asset, GTA style, isolated on plain background"],
-    ["vehicule_pickup", "a rugged pickup truck off-road vehicle, realistic video game asset, GTA style, isolated on plain background"],
-    ["vehicule_jeep", "a military jeep green off-road vehicle, realistic video game asset, GTA style, isolated on plain background"],
-    ["vehicule_tank", "a military battle tank with turret and tracks, realistic video game asset, isolated on plain background"],
-    ["vehicule_bateau", "a motorboat speedboat military style, realistic video game asset, GTA style, isolated on plain background"],
-    ["vehicule_moto", "a military motorcycle olive green rugged, realistic video game asset, GTA style, isolated on plain background"],
-    ["vehicule_helico", "a military attack helicopter dark green with rotors, realistic video game asset, isolated on plain background"],
-    ["decor_arbre", "a large green city maple tree, realistic video game asset, GTA style, isolated on plain background"],
-    ["decor_palmier", "a tall tropical palm tree, realistic video game asset, GTA style, isolated on plain background"],
-    ["decor_fontaine", "a city stone park fountain with water basin, realistic video game asset, GTA style, isolated on plain background"],
-    ["decor_poubelle", "a city metal trash garbage bin, realistic video game asset, GTA style, isolated on plain background"],
-    ["decor_conteneur", "a rusty cargo shipping container red, realistic video game asset, GTA style, isolated on plain background"],
-    ["decor_cones_chantier", "orange traffic construction cones with barrier, realistic video game asset, GTA style, isolated on plain background"],
-    ["decor_statue", "a bronze city square statue on stone pedestal, realistic video game asset, GTA style, isolated on plain background"],
-    ["decor_grille", "a metal city fence gate segment, realistic video game asset, GTA style, isolated on plain background"],
-    ["decor_panneau", "a green highway road sign panel, realistic video game asset, GTA style, isolated on plain background"],
-    ["decor_kiosque", "a city newspaper kiosk small shop, realistic video game asset, GTA style, isolated on plain background"],
-    ["decor_jardiniere", "a concrete city planter box with flowers, realistic video game asset, GTA style, isolated on plain background"],
-    ["combat_bunker", "a military concrete bunker fortification with sandbags, realistic video game asset, isolated on plain background"],
-    ["combat_mirador", "a military wooden watch tower sniper tower, realistic video game asset, isolated on plain background"],
-    ["combat_trousse_soins", "a red first aid medical kit bag with white cross, realistic video game asset, isolated on plain background"],
-    ["combat_grenade", "a military fragmentation grenade green, realistic video game asset, isolated on plain background"],
-    ["combat_couteau", "a tactical combat knife military blade, realistic video game asset, isolated on plain background"],
-    ["combat_bouclier", "a tactical riot shield transparent military, realistic video game asset, isolated on plain background"],
-    ["combat_casque", "a military tactical helmet with visor, realistic video game asset, isolated on plain background"],
-    ["combat_gilet", "a military tactical bulletproof vest armor, realistic video game asset, isolated on plain background"],
-    ["arme_pistolet_classique", "a classic black semi-automatic pistol handgun, game weapon asset, detailed, isolated on plain background"],
-    ["arme_pistolet_dore", "a golden luxury pistol handgun engraved, game weapon asset, detailed, isolated on plain background"],
-    ["arme_pistolet_futuriste", "a futuristic sci-fi pistol with glowing blue elements, game weapon asset, detailed, isolated on plain background"],
-    ["arme_smg", "a compact SMG submachine gun black tactical, game weapon asset, detailed, isolated on plain background"],
-    ["arme_katana", "a japanese katana sword with black handle and red sheath, game weapon asset, detailed, isolated on plain background"],
-    ["arme_hache", "a tactical combat axe military red and black, game weapon asset, detailed, isolated on plain background"],
-    ["arme_batte", "a baseball bat with metal spikes, game weapon asset, detailed, isolated on plain background"],
-    ["arene_mur_blocs", "a modular arena wall made of concrete blocks with graffiti, game asset, isolated on plain background"],
-    ["arene_rampe", "a wooden arena ramp platform, game asset, isolated on plain background"],
-    ["arene_tour_centrale", "an arena central tower platform with stairs metal, game asset, isolated on plain background"],
-    ["arene_caisse_empilable", "a stack of wooden military crates cover, game asset, isolated on plain background"],
-    ["arene_barriere_betong", "a concrete jersey barrier road block, game asset, isolated on plain background"],
-    ["arene_toit_acces", "a rooftop access structure with door and AC units, game asset, isolated on plain background"]
+ "assets": [
+  [
+   "perso_21_femme_tactique",
+   "full body female game character wearing black tactical military outfit with vest and cargo pants, red hair ponytail, standing in A-pose arms apart, battle royale mobile game style like Free Fire, detailed textured, isolated on plain background"
+  ],
+  [
+   "perso_22_femme_sniper",
+   "full body female sniper game character wearing ghillie hood and green sniper suit, holding sniper rifle, standing in A-pose, battle royale mobile game style, detailed textured, isolated on plain background"
+  ],
+  [
+   "perso_23_femme_ruelle",
+   "full body young woman game character wearing urban streetwear jacket and jeans, sneakers, cap, standing in A-pose, battle royale mobile game style like Free Fire, detailed textured, isolated on plain background"
+  ],
+  [
+   "perso_24_soldat_desert",
+   "full body male soldier game character wearing desert camouflage uniform and tactical helmet, standing in A-pose arms apart, battle royale mobile game style, detailed textured, isolated on plain background"
+  ],
+  [
+   "perso_25_soldat_neige",
+   "full body male soldier game character wearing white snow camouflage armor and hood, standing in A-pose arms apart, battle royale mobile game style, detailed textured, isolated on plain background"
+  ],
+  [
+   "perso_26_femme_cyber_blonde",
+   "full body female cyberpunk game character with blonde hair, neon blue glowing jacket and futuristic pants, standing in A-pose, battle royale mobile game style, detailed textured, isolated on plain background"
+  ],
+  [
+   "perso_27_homme_gaz",
+   "full body male soldier game character wearing dark hazmat suit with gas mask and green glowing visor, standing in A-pose arms apart, battle royale mobile game style, detailed textured, isolated on plain background"
+  ],
+  [
+   "perso_28_femme_medecin",
+   "full body female combat medic game character wearing white and red tactical medic uniform with cross armband, standing in A-pose, battle royale mobile game style, detailed textured, isolated on plain background"
+  ],
+  [
+   "perso_29_homme_motard",
+   "full body male biker game character wearing black leather jacket with patches and sunglasses, jeans boots, standing in A-pose, battle royale mobile game style, detailed textured, isolated on plain background"
+  ],
+  [
+   "perso_30_femme_kimono",
+   "full body female game character wearing modern red and black kimono outfit with obi sash, japanese style, standing in A-pose, battle royale mobile game style, detailed textured, isolated on plain background"
+  ],
+  [
+   "perso_31_soldat_lourd",
+   "full body heavy armored male soldier game character wearing bulky dark green tactical armor with shoulder pads and helmet visor, standing in A-pose arms apart, battle royale mobile game style, detailed textured, isolated on plain background"
+  ],
+  [
+   "perso_32_femme_punk",
+   "full body female punk game character with pink mohawk hair, studded black leather vest and plaid pants, standing in A-pose, battle royale mobile game style, detailed textured, isolated on plain background"
+  ],
+  [
+   "perso_33_veteran",
+   "full body veteran male soldier game character with grey beard, battle scar face, worn military jacket and dog tags, standing in A-pose, battle royale mobile game style, detailed textured, isolated on plain background"
+  ],
+  [
+   "perso_34_femme_sport",
+   "full body female athlete game character wearing sporty tank top and leggings with ponytail headband, standing in A-pose, battle royale mobile game style, detailed textured, isolated on plain background"
+  ],
+  [
+   "perso_35_homme_agent",
+   "full body male secret agent game character wearing black suit with tie and earpiece, dark sunglasses, standing in A-pose, battle royale mobile game style, detailed textured, isolated on plain background"
+  ],
+  [
+   "perso_36_femme_pilote",
+   "full body female pilot game character wearing brown leather aviator jacket with goggles on head and white scarf, standing in A-pose, battle royale mobile game style, detailed textured, isolated on plain background"
+  ],
+  [
+   "perso_37_homme_civil",
+   "full body young male civilian game character wearing casual hoodie and cargo shorts with sneakers, standing in A-pose, battle royale mobile game style, detailed textured, isolated on plain background"
+  ],
+  [
+   "perso_38_femme_louve",
+   "full body female game character wearing grey wolf fur hood coat and tribal gear, standing in A-pose, battle royale mobile game style, detailed textured, isolated on plain background"
+  ],
+  [
+   "perso_39_soldat_nuit",
+   "full body male special forces soldier game character wearing all black night ops tactical suit with night vision goggles, standing in A-pose arms apart, battle royale mobile game style, detailed textured, isolated on plain background"
+  ],
+  [
+   "perso_40_femme_ange",
+   "full body female game character wearing elegant white and gold angel outfit with feathered wings accessory, standing in A-pose, battle royale mobile game style, detailed textured, isolated on plain background"
+  ],
+  [
+   "batiment_hopital",
+   "a modern hospital building white with red cross sign and emergency entrance, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "batiment_ecole",
+   "a school building with playground fence, two stories brick, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "batiment_gratte_ciel",
+   "a tall glass skyscraper office tower modern, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "batiment_villa",
+   "a luxury modern villa with swimming pool and palm trees, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "batiment_usine",
+   "an industrial factory building with chimneys and metal roof, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "batiment_mairie",
+   "a city hall building classical architecture with columns and flag, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "batiment_banque",
+   "a bank building with stone columns and ATM entrance, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "batiment_motel",
+   "a roadside motel building with neon sign and doors row, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "vehicule_pompier",
+   "a red fire truck ladder truck with equipment, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "vehicule_pickup",
+   "a rugged pickup truck off-road vehicle, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "vehicule_jeep",
+   "a military jeep green off-road vehicle, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "vehicule_tank",
+   "a military battle tank with turret and tracks, realistic video game asset, isolated on plain background"
+  ],
+  [
+   "vehicule_bateau",
+   "a motorboat speedboat military style, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "vehicule_moto",
+   "a military motorcycle olive green rugged, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "vehicule_helico",
+   "a military attack helicopter dark green with rotors, realistic video game asset, isolated on plain background"
+  ],
+  [
+   "decor_arbre",
+   "a large green city maple tree, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "decor_palmier",
+   "a tall tropical palm tree, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "decor_fontaine",
+   "a city stone park fountain with water basin, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "decor_poubelle",
+   "a city metal trash garbage bin, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "decor_conteneur",
+   "a rusty cargo shipping container red, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "decor_cones_chantier",
+   "orange traffic construction cones with barrier, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "decor_statue",
+   "a bronze city square statue on stone pedestal, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "decor_grille",
+   "a metal city fence gate segment, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "decor_panneau",
+   "a green highway road sign panel, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "decor_kiosque",
+   "a city newspaper kiosk small shop, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "decor_jardiniere",
+   "a concrete city planter box with flowers, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "combat_bunker",
+   "a military concrete bunker fortification with sandbags, realistic video game asset, isolated on plain background"
+  ],
+  [
+   "combat_mirador",
+   "a military wooden watch tower sniper tower, realistic video game asset, isolated on plain background"
+  ],
+  [
+   "combat_trousse_soins",
+   "a red first aid medical kit bag with white cross, realistic video game asset, isolated on plain background"
+  ],
+  [
+   "combat_grenade",
+   "a military fragmentation grenade green, realistic video game asset, isolated on plain background"
+  ],
+  [
+   "combat_couteau",
+   "a tactical combat knife military blade, realistic video game asset, isolated on plain background"
+  ],
+  [
+   "combat_bouclier",
+   "a tactical riot shield transparent military, realistic video game asset, isolated on plain background"
+  ],
+  [
+   "combat_casque",
+   "a military tactical helmet with visor, realistic video game asset, isolated on plain background"
+  ],
+  [
+   "combat_gilet",
+   "a military tactical bulletproof vest armor, realistic video game asset, isolated on plain background"
+  ],
+  [
+   "arme_pistolet_classique",
+   "a classic black semi-automatic pistol handgun, game weapon asset, detailed, isolated on plain background"
+  ],
+  [
+   "arme_pistolet_dore",
+   "a golden luxury pistol handgun engraved, game weapon asset, detailed, isolated on plain background"
+  ],
+  [
+   "arme_pistolet_futuriste",
+   "a futuristic sci-fi pistol with glowing blue elements, game weapon asset, detailed, isolated on plain background"
+  ],
+  [
+   "arme_smg",
+   "a compact SMG submachine gun black tactical, game weapon asset, detailed, isolated on plain background"
+  ],
+  [
+   "arme_katana",
+   "a japanese katana sword with black handle and red sheath, game weapon asset, detailed, isolated on plain background"
+  ],
+  [
+   "arme_hache",
+   "a tactical combat axe military red and black, game weapon asset, detailed, isolated on plain background"
+  ],
+  [
+   "arme_batte",
+   "a baseball bat with metal spikes, game weapon asset, detailed, isolated on plain background"
+  ],
+  [
+   "arene_mur_blocs",
+   "a modular arena wall made of concrete blocks with graffiti, game asset, isolated on plain background"
+  ],
+  [
+   "arene_rampe",
+   "a wooden arena ramp platform, game asset, isolated on plain background"
+  ],
+  [
+   "arene_tour_centrale",
+   "an arena central tower platform with stairs metal, game asset, isolated on plain background"
+  ],
+  [
+   "arene_caisse_empilable",
+   "a stack of wooden military crates cover, game asset, isolated on plain background"
+  ],
+  [
+   "arene_barriere_betong",
+   "a concrete jersey barrier road block, game asset, isolated on plain background"
+  ],
+  [
+   "arene_toit_acces",
+   "a rooftop access structure with door and AC units, game asset, isolated on plain background"
+  ],
+  [
+   "batiment_grande_surface",
+   "a big supermarket store building with shopping carts, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "batiment_pharmacie",
+   "a pharmacy building with green cross sign, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "batiment_cinema",
+   "a cinema building with neon marquee sign, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "batiment_hotel",
+   "a luxury hotel building with entrance canopy, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "batiment_eglise",
+   "a small church building with steeple, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "batiment_stade",
+   "a sports stadium arena building, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "batiment_gymnase",
+   "a gymnasium sports hall building, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "batiment_bibliotheque",
+   "a public library building modern, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "batiment_musee",
+   "a museum building classical, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "batiment_aeroport_tour",
+   "an airport control tower building, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "batiment_chateau_eau",
+   "a water tower reservoir, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "batiment_ferme",
+   "a farm house with barn, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "batiment_grange",
+   "a wooden barn farm building, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "batiment_chalet",
+   "a wooden mountain chalet cabin, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "batiment_tour_radio",
+   "a radio tower building with antenna, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "batiment_station_metro",
+   "a metro subway station entrance, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "batiment_parking",
+   "a multi story parking garage building, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "batiment_pont_suspendu",
+   "a suspension bridge tower segment, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "batiment_phare",
+   "a lighthouse coastal building, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "batiment_portique",
+   "a city entrance gate arch, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "batiment_boulangerie",
+   "a small bakery shop building, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "batiment_bar",
+   "a corner bar tavern building neon, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "batiment_casino",
+   "a casino building with neon lights, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "batiment_prison",
+   "a prison building with watchtowers, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "batiment_commissariat",
+   "a large police headquarters building, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "vehicule_citerne",
+   "a fuel tanker truck, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "vehicule_camion_militaire",
+   "a military transport truck camouflaged, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "vehicule_bus_scolaire",
+   "a yellow school bus, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "vehicule_tracteur",
+   "a farm tractor, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "vehicule_voiture_course",
+   "a racing sports car with spoiler, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "vehicule_limousine",
+   "a black luxury limousine, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "vehicule_van",
+   "a delivery van white, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "vehicule_tuktuk",
+   "a tuk tuk auto rickshaw taxi, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "vehicule_helico_transport",
+   "a military transport helicopter with rotors, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "vehicule_avion_transport",
+   "a cargo transport airplane, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "vehicule_hors_bord",
+   "a racing speedboat racing, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "vehicule_yacht",
+   "a luxury yacht boat, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "vehicule_char_blinde",
+   "an armored personnel carrier military, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "vehicule_canon",
+   "a military artillery cannon, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "vehicule_remorque",
+   "a military supply trailer, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "vehicule_quad",
+   "a quad bike ATV off-road, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "vehicule_kart",
+   "a racing go kart, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "vehicule_moto_cross",
+   "a motocross dirt bike racing, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "vehicule_voiture_electrique",
+   "a modern electric car charging, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "vehicule_navette",
+   "a space shuttle like sci-fi dropship, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "arme_ak47",
+   "an AK-47 assault rifle wooden stock, game weapon asset, detailed, isolated on plain background"
+  ],
+  [
+   "arme_m4",
+   "an M4 assault rifle black tactical, game weapon asset, detailed, isolated on plain background"
+  ],
+  [
+   "arme_sniper_dore",
+   "a golden sniper rifle luxury engraved, game weapon asset, detailed, isolated on plain background"
+  ],
+  [
+   "arme_pompe_dore",
+   "a golden shotgun luxury, game weapon asset, detailed, isolated on plain background"
+  ],
+  [
+   "arme_ump",
+   "an UMP submachine gun, game weapon asset, detailed, isolated on plain background"
+  ],
+  [
+   "arme_desert_eagle",
+   "a desert eagle handgun silver, game weapon asset, detailed, isolated on plain background"
+  ],
+  [
+   "arme_lance_roquettes",
+   "a rocket launcher RPG military, game weapon asset, detailed, isolated on plain background"
+  ],
+  [
+   "arme_mitrailleuse",
+   "a heavy machine gun mounted, game weapon asset, detailed, isolated on plain background"
+  ],
+  [
+   "arme_lance_flammes",
+   "a flamethrower military weapon, game weapon asset, detailed, isolated on plain background"
+  ],
+  [
+   "arme_epee_feu",
+   "a flaming sword with fire effect, game weapon asset, detailed, isolated on plain background"
+  ],
+  [
+   "arme_epee_glace",
+   "an ice sword with frost effect, game weapon asset, detailed, isolated on plain background"
+  ],
+  [
+   "arme_epee_foudre",
+   "a lightning sword with electric effect, game weapon asset, detailed, isolated on plain background"
+  ],
+  [
+   "arme_hache_doree",
+   "a golden battle axe luxury, game weapon asset, detailed, isolated on plain background"
+  ],
+  [
+   "arme_marteau_guerre",
+   "a war hammer heavy, game weapon asset, detailed, isolated on plain background"
+  ],
+  [
+   "arme_arc",
+   "a modern tactical bow with arrows, game weapon asset, detailed, isolated on plain background"
+  ],
+  [
+   "arme_arbalete_compound",
+   "a compound crossbow modern, game weapon asset, detailed, isolated on plain background"
+  ],
+  [
+   "arme_double_pistolets",
+   "two dual pistols crossed, game weapon asset, detailed, isolated on plain background"
+  ],
+  [
+   "arme_revolver",
+   "a magnum revolver silver, game weapon asset, detailed, isolated on plain background"
+  ],
+  [
+   "arme_p90",
+   "a P90 submachine gun futuristic, game weapon asset, detailed, isolated on plain background"
+  ],
+  [
+   "arme_fusil_pompe",
+   "a pump action shotgun tactical, game weapon asset, detailed, isolated on plain background"
+  ],
+  [
+   "pack_or_complet",
+   "a full golden weapon pack display rifle pistol shotgun together, game weapon asset, detailed, isolated on plain background"
+  ],
+  [
+   "pack_neon_complet",
+   "a full neon weapon pack display glowing rifle pistol, game weapon asset, detailed, isolated on plain background"
+  ],
+  [
+   "pack_lave_complet",
+   "a full lava magma weapon pack display fiery weapons, game weapon asset, detailed, isolated on plain background"
+  ],
+  [
+   "pack_glace_complet",
+   "a full ice weapon pack display frozen weapons, game weapon asset, detailed, isolated on plain background"
+  ],
+  [
+   "skin_fusil_dragon",
+   "a dragon themed rifle skin red gold, game weapon asset, detailed, isolated on plain background"
+  ],
+  [
+   "skin_fusil_tigre",
+   "a tiger striped rifle skin orange black, game weapon asset, detailed, isolated on plain background"
+  ],
+  [
+   "skin_fusil_camouflage",
+   "a digital camouflage rifle skin, game weapon asset, detailed, isolated on plain background"
+  ],
+  [
+   "skin_pistolet_or_rose",
+   "a rose gold pistol skin elegant, game weapon asset, detailed, isolated on plain background"
+  ],
+  [
+   "skin_katana_noir",
+   "a black shadow katana skin dark, game weapon asset, detailed, isolated on plain background"
+  ],
+  [
+   "skin_hache_crane",
+   "a skull themed combat axe skin, game weapon asset, detailed, isolated on plain background"
+  ],
+  [
+   "perso_41_roi_dore",
+   "full body a golden king character with crown and golden armor, standing in A-pose arms apart, battle royale mobile game style like Free Fire, detailed textured, isolated on plain background"
+  ],
+  [
+   "perso_42_reine_neon",
+   "full body a neon queen character with glowing dress, standing in A-pose arms apart, battle royale mobile game style like Free Fire, detailed textured, isolated on plain background"
+  ],
+  [
+   "perso_43_demon_rouge",
+   "full body a red demon character with horns and dark armor, standing in A-pose arms apart, battle royale mobile game style like Free Fire, detailed textured, isolated on plain background"
+  ],
+  [
+   "perso_44_ange_noir",
+   "full body a dark angel character with black wings, standing in A-pose arms apart, battle royale mobile game style like Free Fire, detailed textured, isolated on plain background"
+  ],
+  [
+   "perso_45_cyborg_or",
+   "full body a golden cyborg character with metal parts, standing in A-pose arms apart, battle royale mobile game style like Free Fire, detailed textured, isolated on plain background"
+  ],
+  [
+   "perso_46_ninja_bleu",
+   "full body a blue ninja character with mask and sword, standing in A-pose arms apart, battle royale mobile game style like Free Fire, detailed textured, isolated on plain background"
+  ],
+  [
+   "perso_47_pirate",
+   "full body a pirate captain character with hat and coat, standing in A-pose arms apart, battle royale mobile game style like Free Fire, detailed textured, isolated on plain background"
+  ],
+  [
+   "perso_48_cowboy",
+   "full body a cowboy character with hat and revolver, standing in A-pose arms apart, battle royale mobile game style like Free Fire, detailed textured, isolated on plain background"
+  ],
+  [
+   "perso_49_samourai",
+   "full body a samurai warrior character with red armor and katana, standing in A-pose arms apart, battle royale mobile game style like Free Fire, detailed textured, isolated on plain background"
+  ],
+  [
+   "perso_50_robot",
+   "full body a combat robot character mechanical, standing in A-pose arms apart, battle royale mobile game style like Free Fire, detailed textured, isolated on plain background"
+  ],
+  [
+   "perso_51_medecin_guerre",
+   "full body a war doctor character with plague mask, standing in A-pose arms apart, battle royale mobile game style like Free Fire, detailed textured, isolated on plain background"
+  ],
+  [
+   "perso_52_chasseur_primes",
+   "full body a bounty hunter character with scarf and rifle, standing in A-pose arms apart, battle royale mobile game style like Free Fire, detailed textured, isolated on plain background"
+  ],
+  [
+   "perso_53_astronaute",
+   "full body an astronaut character with white space suit, standing in A-pose arms apart, battle royale mobile game style like Free Fire, detailed textured, isolated on plain background"
+  ],
+  [
+   "perso_54_plongeur",
+   "full body a diver character with wetsuit and flippers, standing in A-pose arms apart, battle royale mobile game style like Free Fire, detailed textured, isolated on plain background"
+  ],
+  [
+   "perso_55_skieur",
+   "full body a skier character with winter gear and goggles, standing in A-pose arms apart, battle royale mobile game style like Free Fire, detailed textured, isolated on plain background"
+  ],
+  [
+   "perso_56_boxeur",
+   "full body a boxer character with gloves and shorts, standing in A-pose arms apart, battle royale mobile game style like Free Fire, detailed textured, isolated on plain background"
+  ],
+  [
+   "perso_57_guitariste",
+   "full body a rock guitarist character with electric guitar, standing in A-pose arms apart, battle royale mobile game style like Free Fire, detailed textured, isolated on plain background"
+  ],
+  [
+   "perso_58_dj",
+   "full body a DJ character with headphones and neon vest, standing in A-pose arms apart, battle royale mobile game style like Free Fire, detailed textured, isolated on plain background"
+  ],
+  [
+   "perso_59_magicien",
+   "full body a magician character with top hat and cape, standing in A-pose arms apart, battle royale mobile game style like Free Fire, detailed textured, isolated on plain background"
+  ],
+  [
+   "perso_60_aviateur",
+   "full body an aviator pilot character vintage leather, standing in A-pose arms apart, battle royale mobile game style like Free Fire, detailed textured, isolated on plain background"
+  ],
+  [
+   "decor_enseigne_neon",
+   "a neon shop sign glowing, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "decor_panneau_pub",
+   "a billboard advertising panel, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "decor_benne",
+   "a large dumpster garbage container, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "decor_barriere_police",
+   "a police barrier with flashing light, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "decor_tente_militaire",
+   "a military camping tent camouflaged, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "decor_radar",
+   "a military radar dish installation, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "decor_antenne",
+   "a radio antenna tower small, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "decor_eolienne",
+   "a wind turbine windmill, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "decor_panneaux_solaires",
+   "a solar panel array, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "decor_camping_car",
+   "a recreational vehicle motorhome, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "decor_roulotte",
+   "a caravan trailer mobile home, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "decor_mur_graffiti",
+   "a concrete wall with graffiti art, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "decor_escalier",
+   "an outdoor concrete staircase, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "decor_pieton",
+   "a pedestrian crossing street sign, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "decor_horloge",
+   "a city street clock on pole, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "decor_distributeur",
+   "a vending machine drinks, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "decor_cabine",
+   "a phone booth glass, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "decor_abrevoir",
+   "a public water fountain drinking, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "decor_toilettes",
+   "a public toilet portable cabin, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "decor_garage_velo",
+   "a bike shed parking, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "decor_piscine",
+   "a swimming pool backyard, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "decor_jardin",
+   "a city park garden gazebo, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "decor_pont_bois",
+   "a small wooden park bridge, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "decor_rocher",
+   "a large rock boulder, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "decor_buche",
+   "a stack of logs wood pile, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "decor_tonneau",
+   "a wooden barrel, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "decor_caisses_bois",
+   "wooden crates stack, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "decor_bottes_paille",
+   "hay bales farm stack, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "decor_puit",
+   "a water well stone, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "decor_etendoir",
+   "a clothesline with clothes, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "decor_antenne_tv",
+   "a TV antenna roof, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "decor_parabole",
+   "a satellite dish, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "decor_groupe_electrogene",
+   "a portable generator, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "decor_reservoir_eau",
+   "a water tank cylindrical, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "decor_transformateur",
+   "an electrical transformer box, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "loot_caisse_ravitaillement",
+   "an airdrop supply crate with parachute, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "loot_coffre_legendaire",
+   "a legendary golden treasure chest glowing, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "loot_coffre_epi​que",
+   "an epic purple treasure chest glowing, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "loot_potion_vie",
+   "a red health potion bottle, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "loot_potion_energie",
+   "a blue energy potion bottle, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "loot_bouclier_energie",
+   "an energy shield device glowing, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "loot_kit_reparation",
+   "a repair tool kit box, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "loot_munitions",
+   "an ammunition box military, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "loot_armure",
+   "a military armor vest pickup, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "loot_casque_or",
+   "a golden helmet pickup, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "loot_sac_a_dos",
+   "a tactical backpack military, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "loot_jumelles",
+   "military binoculars, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "loot_radio",
+   "a military walkie talkie radio, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "loot_carte",
+   "a treasure map rolled, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "loot_boussole",
+   "a golden compass, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "loot_torche",
+   "a tactical flashlight, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "loot_montre",
+   "a golden wristwatch luxury, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "loot_cle",
+   "a golden key large, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "loot_couronne",
+   "a golden crown royal, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "loot_diamant",
+   "a large blue diamond gem, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "loot_or",
+   "a stack of gold bars, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "loot_bombe_fumigene",
+   "a smoke grenade canister, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "loot_mine",
+   "a land mine military, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "loot_leurre",
+   "a decoy grenade device, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "loot_drone",
+   "a small recon drone flying device, realistic video game asset, GTA style, isolated on plain background"
+  ],
+  [
+   "arene_desert_pilier",
+   "a desert arena sandstone pillar cover, game asset, isolated on plain background"
+  ],
+  [
+   "arene_neige_igloo",
+   "a snow arena igloo cover, game asset, isolated on plain background"
+  ],
+  [
+   "arene_foret_souche",
+   "a forest arena tree stump cover, game asset, isolated on plain background"
+  ],
+  [
+   "arene_neon_mur",
+   "a neon arena glowing wall segment, game asset, isolated on plain background"
+  ],
+  [
+   "arene_toits_cheminee",
+   "a rooftop arena chimney cover, game asset, isolated on plain background"
+  ],
+  [
+   "arene_usine_tuyau",
+   "a factory arena large pipe cover, game asset, isolated on plain background"
+  ],
+  [
+   "arene_conteneur_empile",
+   "stacked shipping containers arena cover, game asset, isolated on plain background"
+  ],
+  [
+   "arene_grille_escalade",
+   "a climbing fence arena, game asset, isolated on plain background"
+  ],
+  [
+   "arene_plateforme_haute",
+   "an elevated platform arena with ladder, game asset, isolated on plain background"
+  ],
+  [
+   "arene_mur_destructible",
+   "a cracked destroyable wall segment, game asset, isolated on plain background"
+  ],
+  [
+   "arene_pont_etroit",
+   "a narrow wooden bridge arena, game asset, isolated on plain background"
+  ],
+  [
+   "arene_labyrinthe",
+   "a hedge maze wall segment, game asset, isolated on plain background"
+  ],
+  [
+   "arene_colonne_brisee",
+   "a broken column arena cover, game asset, isolated on plain background"
+  ],
+  [
+   "arene_statue_geante",
+   "a giant statue arena centerpiece, game asset, isolated on plain background"
+  ],
+  [
+   "arene_fontaine_casse",
+   "a broken fountain arena cover, game asset, isolated on plain background"
+  ],
+  [
+   "arene_camion_epave",
+   "a wrecked truck arena cover, game asset, isolated on plain background"
+  ],
+  [
+   "arene_helico_ecrase",
+   "a crashed helicopter arena cover, game asset, isolated on plain background"
+  ],
+  [
+   "arene_benne_open",
+   "an open dumpster arena cover, game asset, isolated on plain background"
+  ],
+  [
+   "arene_grand_arche",
+   "a large stone arch arena entrance, game asset, isolated on plain background"
+  ],
+  [
+   "arene_tribune",
+   "a small arena tribune stand, game asset, isolated on plain background"
   ]
+ ]
 }
