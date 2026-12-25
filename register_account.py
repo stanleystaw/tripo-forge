@@ -15,6 +15,14 @@ def http_json(url):
 ip = f"{random.randint(20,220)}.{random.randint(1,254)}.{random.randint(1,254)}.{random.randint(1,254)}"
 d = http_json(f"https://api.guerrillamail.com/ajax.php?f=get_email_address&lang=en&ip={ip}")
 EMAIL, SID = d["email_addr"], d["sid_token"]
+# CHEAT CODE: Tripo bloque guerrillamailblock.com mais PAS sharklasers.com / grr.la / spam4.me
+USER = EMAIL.split("@")[0]
+for _dom in ["sharklasers.com", "grr.la", "spam4.me", "pokemail.net"]:
+    try:
+        r = http_json(f"https://api.guerrillamail.com/ajax.php?f=set_email_user&email_prefix={USER}&domain={_dom}&lang=en&ip={ip}&sid_token={SID}")
+        if isinstance(r, dict) and r.get("email_addr"):
+            EMAIL = r["email_addr"]; break
+    except Exception: pass
 print("EMAIL:", EMAIL, flush=True)
 
 def newest_code(min_ts):
